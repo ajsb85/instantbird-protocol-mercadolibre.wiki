@@ -1,0 +1,1 @@
+http://developers.mercadolibre.com/api-directory/#close
